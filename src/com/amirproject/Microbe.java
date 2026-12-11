@@ -6,6 +6,6 @@ public class Microbe {
     private int energy;
     private double size;
     private int generation;
-    private boolean alive;
+    private boolean live;
 
 }
