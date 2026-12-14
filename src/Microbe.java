@@ -102,8 +102,7 @@ public class Microbe {
         energy /= 2;
 
         int nextGen = getGeneration() + 1;
-        String daughterName = name + " -g " + nextGen;
-
+        String daughterName = name + "-g" + nextGen;
         Microbe daughter = new Microbe(daughterName, getSpecies(), getEnergy(), getSize());
         daughter.generation = nextGen;
         return daughter;

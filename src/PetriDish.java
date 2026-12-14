@@ -46,9 +46,12 @@ public class PetriDish {
             slots[i].live();
         }
         for (int i = 0; i < before; i++) {
-            add(slots[i].divide());
-        }
+            Microbe daughter = slots[i].divide();
 
+            if (daughter != null && add(daughter)) {
+                added++;
+            }
+        }
         return added;
     }
 
