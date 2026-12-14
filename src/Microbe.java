@@ -1,4 +1,3 @@
-package com.amirproject;
 
 public class Microbe {
     private String name;
@@ -8,12 +7,33 @@ public class Microbe {
     private int generation;
     private boolean alive = true;
 
-    public Microbe(String name, String species, int energy, double size)
-    {
-        this.name = name;
-        this.energy = energy;
-        this.size = size;
-        this.species = species;
+    public Microbe(String name, String species, int energy, double size) {
+        if (name == null || name.isBlank()) {
+            this.name = "microbe";
+        } else {
+            this.name = name;
+        }
+
+        if (species == null || species.isBlank()) {
+            this.species = "unknown";
+        } else {
+            this.species = species;
+        }
+
+        if (energy < 0 || energy > 100) {
+            this.energy = 50;
+        } else {
+            this.energy = energy;
+        }
+
+        if (Double.isNaN(size) || size < 0.5 || size > 10.0) {
+            this.size = 1.0;
+        } else {
+            this.size = size;
+        }
+
+        this.generation = 1;
+        this.alive = true;
     }
 
     public Microbe(String name, String species)
@@ -23,7 +43,7 @@ public class Microbe {
 
     public boolean setName(String name)
     {
-        if (name == null || name == "")
+        if (name == null || name.isBlank())
             return false;
         this.name = name;
         return true;
@@ -42,11 +62,12 @@ public class Microbe {
         if ((!isAlive()) || food <= 0)
             return false;
 
-        if(!(food > 100-(getEnergy())))
+        if(food > 100-(getEnergy()))
         {
-            return true;
+            energy = 100;
         }
-        energy += food;
+        else
+            energy += food;
         return true;
     }
 
