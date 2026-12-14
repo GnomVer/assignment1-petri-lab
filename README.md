@@ -24,8 +24,29 @@ Images rendered from the real console output.
 
 ![Main, ticks 0-4](docs/screenshots/main-1.png)
 ![Main, ticks 5-9](docs/screenshots/main-2.png)
-![Tests](docs/screenshots/tests.png)
+## 3. Screenshots
 
+### Test Results
+
+![Test 1](docs/screenshots/test1.png)
+
+![Test 2](docs/screenshots/test2.png)
+
+![Test 3](docs/screenshots/test3.png)
+
+![Test 4](docs/screenshots/test4.png)
+
+![Test 5](docs/screenshots/test5.png)
+
+![Test 6](docs/screenshots/test6.png)
+
+![Test 7](docs/screenshots/test7.png)
+
+![Test 8](docs/screenshots/test8.png)
+
+![Test 9](docs/screenshots/test9.png)
+
+![Test 10](docs/screenshots/test10.png)
 ## Questions
 
 **Why is there no setter for species, energy and generation?**
